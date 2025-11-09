@@ -1,0 +1,8 @@
+*
+!.gitignore
+!pubspec.yaml
+!*.md
+!lib/
+!lib/**
+!assets/
+!assets/**
